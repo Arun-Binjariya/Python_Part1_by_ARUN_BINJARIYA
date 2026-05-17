@@ -1,0 +1,9 @@
+print("hello"
+      "world"
+      "arun")
+#method1
+print("""hello
+world
+arun""")
+#method2
+print("hello\nworld\narun")
